@@ -25,8 +25,8 @@ export default class Header extends Component {
             fixed="top"
             collapseOnSelect
             expand="md"
-            bg="dark"
             variant="dark"
+            style={{ backgroundColor: "rgb(199, 170, 9)" }}
           >
             <Container>
               <Navbar.Brand href="/">
@@ -61,7 +61,7 @@ export default class Header extends Component {
                     placeholder="Search"
                     className="mr-sm-2"
                   />
-                  <Button variant="outline-info"> Search</Button>
+                  <Button variant="light"> Search</Button>
                 </Form>
               </Navbar.Collapse>
             </Container>
